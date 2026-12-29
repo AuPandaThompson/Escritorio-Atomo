@@ -1,26 +1,97 @@
-# Luma Team · Gmail 版
+# Escritorio Átomo · 组织级上下文解决方案
 
-**把一条工作消息接着做下去。** 在 Luma 里，可以把一段聊天交给 Agent，核对相关资料，整理成待办，再把答复带回原来的会话。邮件、日历、项目和知识库都在同一个 Windows 桌面工作台里。
+[**下载 Windows x64 · 0.24.5**](https://github.com/AuPandaThompson/Escritorio-Atomo/releases/download/v0.24.5/Escritorio-Atomo-0.24.5-Windows-x64.zip)　 ·　[安装与连接](guide/START.md)　 ·　[离线功能图册](https://github.com/AuPandaThompson/Escritorio-Atomo/releases/download/v0.24.5/Escritorio-Atomo-0.24.5-Guide.html)　 ·　[发布说明](https://github.com/AuPandaThompson/Escritorio-Atomo/releases/tag/v0.24.5)　 ·　[校验文件](SHA256SUMS.txt)
 
-[下载 Windows x64 · 0.24.4](https://github.com/AuPandaThompson/Luma/releases/download/v0.24.4/Luma-Team-0.24.4-Windows-x64.zip)　·　[安装与连接指南](guide/START.md)　·　[版本发布页](https://github.com/AuPandaThompson/Luma/releases/tag/v0.24.4)　·　[SHA-256](SHA256SUMS.txt)
+**“客户在问，海外版这周五能按时上线吗？”**
+
+答案散在好几个地方。测试在群里报了进度，研发在看板上更新了回退方案，客户还在邮件里问培训时间。Escritorio Átomo 把这些线索放回同一个项目。你可以在收到问题的地方请 Agent 查资料、核对进展，再决定怎么回。
+
+![钉钉项目群里，同事询问上线时间，输入框上方给出了带复测和评审时间的建议](screenshots/02-messages.jpg)
+
+*截图来自中文桌面客户端。人物、项目、消息、指标和 AI 输出均为模拟数据，首次打开是空工作区。*
+
+## 先看还差哪一项
+
+96 项回归通过了 95 项。剩下的那一项，刚好是客户培训要用的万行报表导出。打开 Agent 中心，可以把群里说的、看板上完成的、验收记录里还缺的放进一张表。需要追问的事项可以直接勾选、加入待办，表格也能导出为 Excel 或 CSV。
+
+![Agent 对照群聊、验收资料和项目看板，列出依据和可交互的待办](screenshots/03-agent.jpg)
+
+<details>
+<summary><b>看看这条回复参考了哪些资料</b>　·　会话侧栏与项目知识库</summary>
+
+在输入框旁打开 AI 助手，可以查看当前关联的项目，调整引用，或带着同一段对话继续追问。选好答复后点「填入回复框」，再按自己的语气修改。
+
+![AI 助手与原会话并排，顶部可展开查看本轮引用和组织资料](screenshots/11-context.jpg)
+
+一个项目可以引用多套资料。产品组维护规格，测试组维护验收记录，交付组维护操作手册。每个知识模块都能装下多层文件夹和文档，也可以单独保留个人资料。
+
+![知识库按规格、发布、客户反馈、测试、交付和决策分成六个模块](screenshots/08-library.jpg)
+
+</details>
+
+## 看见指标从哪天开始变化
+
+12 月 11 日到 17 日，报表导出成功率从 **98.6% 降到 91.2%**。点开 12 月 14 日的两项变更，可以看到等待上限从 120 秒降到 90 秒，批处理并发从 8 路升到 12 路。要判断哪一项影响了客户，可以从图表进入 Agent 排查，核对生效范围、超时日志和复测结果。
+
+![反馈与洞察显示导出成功率曲线、12 月 14 日的两项变更及需要验证的解释](screenshots/07-insights.jpg)
+
+## 让复测结果赶上发布评审
+
+在项目看板里，回退方案已经完成，万行报表还在复测。点任务卡上的星形按钮，Agent 就能从这项任务接着处理。打开 17:00 的评审日程，可以结合项目进度准备简报，会后在同一场会议里查看纪要。
+
+![发布评审的会前简报，右侧列出关联项目和未完成任务](screenshots/10-meeting.jpg)
+
+<details>
+<summary><b>查看今天的工作安排</b>　·　工作台、项目看板与日历</summary>
+
+工作台把值得关注的变化、当天日程、待办和最近的 Agent 对话放在一起。切到「本月」或「全部」可以检查后续安排。
+
+![工作台显示今日四场会议、待办完成情况和最近的 Agent 工作](screenshots/01-workday.jpg)
+
+看板按状态排列任务卡，能看到负责人、截止日和检查项。复测、发布范围和客户通知分别有人跟进。
+
+![项目看板区分待开始、进行中和已完成的六项工作](screenshots/04-board.jpg)
+
+选中日期，查看钉钉日程与当天到期的待办。16:00 拿到复测结果，17:00 评审，17:30 给客户回信。
+
+![日历中同一天的会议安排、会前准备入口和到期待办](screenshots/05-calendar.jpg)
+
+</details>
+
+## 给客户一个现在就能用的答复
+
+飞书里的交付同事已经验证，分周导出能拿到完整数据。即使还不能承诺全量上线，也能先告诉客户怎么完成培训，以及几点能得到明确答复。
+
+![飞书会话中确认分周导出的临时方案，可引用消息、转成待办或交给 Agent](screenshots/09-feishu.jpg)
+
+邮件目前支持 **Gmail**。可以先翻译原文，再自己写回复，或点「填入」采用 AI 草稿。发送前还能修改正文、核对收件人、添加抄送、密送和附件。
+
+![邮件阅读页保留回复、回复全部、转发、翻译和可以编辑的建议回复](screenshots/06-gmail.jpg)
 
 ## 第一次使用
 
-1. 在 **Releases** 下载 **Luma-Team-0.24.4-Windows-x64.zip**。GitHub 自动生成的 Source code 只包含此发布仓库的说明文件。
-2. 核对下载文件，完整解压到较短的本地路径。双击 `Windows\Luma-Team.exe`，保留它旁边的全部文件。当前 Windows 版为便携 ZIP，未做 Luma 发布者代码签名。
+1. 在 **Releases** 下载 **Escritorio-Atomo-0.24.5-Windows-x64.zip**。GitHub 自动生成的 Source code 只包含说明和截图。
+2. 核对下载文件，完整解压到较短的本地路径。双击 `Windows\Escritorio Átomo.exe`，保留它旁边的全部文件。当前 Windows 版为便携 ZIP，尚未进行发布者代码签名。
 3. 填写显示名称。按需连接自己的账号。可以只接邮箱，也可以让钉钉、飞书和邮箱一起工作。AI 默认为未配置。
 
+<details>
+<summary>查看首次启动界面</summary>
+
+![首次启动时可选择自己连接钉钉、飞书、邮箱和个人 API，或复制配置任务交给本机助手检查环境](screenshots/12-welcome.jpg)
+
+</details>
+
 ```powershell
-Get-FileHash -LiteralPath .\Luma-Team-0.24.4-Windows-x64.zip -Algorithm SHA256
+Get-FileHash -LiteralPath .\Escritorio-Atomo-0.24.5-Windows-x64.zip -Algorithm SHA256
 ```
 
-预期 SHA-256 为 `cebd7255a36a7701fbae987c06d244cc0658a08dac73e39dc4f105959812f1e5`。
+预期 SHA-256 为 `079ed01242d1b5841438348717dd4852913627b31fe4604dda76da20a9fd81d9`。
 
-## 连接什么，自己决定
+## 按需连接自己的账号
 
 | 入口 | 这版可以做什么 | 需要准备 |
 |---|---|---|
-| 邮件 | 默认 Gmail，支持手写、回复、转发、收件人、抄送、密送和附件。可切换 Outlook.com、Microsoft 365 或手动配置其他 IMAP 和 SMTP 邮箱 | Gmail 应用专用密码或自己的 Google 桌面应用。微软账户使用本人或组织的 Entra 桌面应用。每个工作区绑定一个邮箱地址 |
+| 邮件 | 目前支持 Gmail，可写信、回复、转发、抄送、密送和收发附件。其他邮箱的配置方式见[连接指南](guide/START.md) | Gmail 应用专用密码或自己的 Google 桌面应用。每个工作区绑定一个邮箱地址 |
 | 消息 → 钉钉 | 单聊和群聊、查找历史、范围同步。日历和待办可分开连接 | 本机钉钉 CLI 授权，确认组织和范围 |
 | 消息 → 飞书 | 在独立网页登录，或接入原生会话。授权后可查看单聊与群聊、翻页、查消息、引用回复、转待办和交给 Agent | 原生接入需自建应用的用户权限。发送另行授权。网页版单独登录，不会自动把网页记录导给 Agent |
 | Agent 中心 | 基于选定的工作资料查找、起草、追问，处理清单和交付文件。飞书回复可填回当前登录期间的原会话，核对后发送 | 本人提供兼容 Responses 的服务地址、模型与密钥，单独决定是否允许处理工作内容 |
@@ -33,6 +104,6 @@ Get-FileHash -LiteralPath .\Luma-Team-0.24.4-Windows-x64.zip -Algorithm SHA256
 - 首次安装是空工作区。发布文件不含可用的个人密钥、账号、组织通讯录、邮箱存档、知识库、聊天备份或模型额度。连接服务时只在对应的配置页输入凭据。
 - 工作库留在当前 Windows 用户下。启用 AI 后，相关内容可能发往所选服务，使用前请确认有权限。对外发送前核对目标和内容。
 - 升级前先备份并退出旧版，解压到新目录。换电脑可使用加密工作库备份或对话备份，单独保管口令，在新设备重新授权。不要把运行后的数据目录或备份上传到此仓库。
-- [连接排查](guide/LUMA_SETUP.md)　·　[离线图文指南](https://github.com/AuPandaThompson/Luma/releases/download/v0.24.4/Luma-Team-0.24.4-Guide.html)
+- [连接排查](guide/SETUP.md)　·　[离线图册与指南](https://github.com/AuPandaThompson/Escritorio-Atomo/releases/download/v0.24.5/Escritorio-Atomo-0.24.5-Guide.html)
 
-本仓库用于发布 Windows 应用和使用说明。第三方许可证随包保留，见 Windows 目录的 LICENSE、LICENSES.chromium.html、resources/licenses 和 resources/harness。
+本仓库用于发布 Windows 应用、功能截图和使用说明。第三方许可证随包保留，见 Windows 目录的 LICENSE、LICENSES.chromium.html、resources/licenses 和 resources/harness。

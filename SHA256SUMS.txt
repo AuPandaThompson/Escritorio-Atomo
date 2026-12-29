@@ -1,2 +1,2 @@
-cebd7255a36a7701fbae987c06d244cc0658a08dac73e39dc4f105959812f1e5  Luma-Team-0.24.4-Windows-x64.zip
-9804a79553ba5e2118da76ce74837cb3306a885e6e1aea7695dab3993f6ecb5d  Luma-Team-0.24.4-Guide.html
+079ed01242d1b5841438348717dd4852913627b31fe4604dda76da20a9fd81d9  Escritorio-Atomo-0.24.5-Windows-x64.zip
+6f7bcd01b67e5bdac2f884e1f016aec5578d7adcc46c685cf0fa408d070a9f2c  Escritorio-Atomo-0.24.5-Guide.html
