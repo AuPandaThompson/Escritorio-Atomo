@@ -1,0 +1,9 @@
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/SHA256SUMS.txt
+!/guide/
+/guide/*
+!/guide/START.md
+!/guide/LUMA_SETUP.md

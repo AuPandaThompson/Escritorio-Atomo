@@ -1,0 +1,2 @@
+cebd7255a36a7701fbae987c06d244cc0658a08dac73e39dc4f105959812f1e5  Luma-Team-0.24.4-Windows-x64.zip
+9804a79553ba5e2118da76ce74837cb3306a885e6e1aea7695dab3993f6ecb5d  Luma-Team-0.24.4-Guide.html
