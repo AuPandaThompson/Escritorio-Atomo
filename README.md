@@ -1,4 +1,4 @@
-# Escritorio Átomo · 组织级上下文解决方案
+# Escritorio Átomo · 个人工作台 · 组织级上下文解决方案
 
 [**下载 Windows x64 · 0.24.5**](https://github.com/AuPandaThompson/Escritorio-Atomo/releases/download/v0.24.5/Escritorio-Atomo-0.24.5-Windows-x64.zip)　 ·　[安装与连接](guide/START.md)　 ·　[离线功能图册](https://github.com/AuPandaThompson/Escritorio-Atomo/releases/download/v0.24.5/Escritorio-Atomo-0.24.5-Guide.html)　 ·　[发布说明](https://github.com/AuPandaThompson/Escritorio-Atomo/releases/tag/v0.24.5)　 ·　[校验文件](SHA256SUMS.txt)
 
